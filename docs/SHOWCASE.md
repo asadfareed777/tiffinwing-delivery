@@ -1,4 +1,4 @@
-# Showcase kit for Swiftdrop
+# Showcase kit for Tiffinwing
 
 ## Images & video
 | File | Use |
@@ -17,7 +17,7 @@
 
 ## LinkedIn post
 
-> 🛵 **New portfolio project: Swiftdrop, food delivery with live tracking**
+> 🛵 **New portfolio project: Tiffinwing, food delivery with live tracking**
 >
 > Order, check out, then watch your rider move across the map in real time.
 >
@@ -27,12 +27,12 @@
 > ✅ Cart, promo codes, distance-based fees, tipping
 > ✅ Node.js WebSocket server + end-to-end test, all run in CI
 >
-> Code 👉 https://github.com/asadfareed777/swiftdrop-delivery
+> Code 👉 https://github.com/asadfareed777/tiffinwing-delivery
 >
 > #AndroidDev #Kotlin #JetpackCompose #WebSockets #RealTime #MobileDevelopment
 
 ## LinkedIn "Projects" entry
-**Swiftdrop: Food Delivery with Live Tracking (Android)**
+**Tiffinwing: Food Delivery with Live Tracking (Android)**
 Delivery app with restaurants, cart and checkout, and real-time order tracking over WebSockets. Pure-Kotlin core (A* routing, ETA, pricing, order state reducer, reconnect backoff) with 22 unit tests; custom Canvas map; OkHttp WebSocket client with an offline simulator behind one interface; Node.js tracking server with an end-to-end test. Tech: Kotlin, Jetpack Compose, Coroutines/Flow, Hilt, OkHttp, kotlinx.serialization, Node.js, GitHub Actions.
 
 ## Fiverr portfolio item

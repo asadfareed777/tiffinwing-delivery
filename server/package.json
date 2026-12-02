@@ -1,7 +1,7 @@
 {
-  "name": "swiftdrop-tracking-server",
+  "name": "tiffinwing-tracking-server",
   "version": "1.0.0",
-  "description": "WebSocket server that streams live courier tracking for the Swiftdrop Android app",
+  "description": "WebSocket server that streams live courier tracking for the Tiffinwing Android app",
   "main": "tracking-server.js",
   "scripts": {
     "start": "node tracking-server.js",

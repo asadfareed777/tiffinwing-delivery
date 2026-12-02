@@ -40,5 +40,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: swiftdrop-debug-apk
+          name: tiffinwing-debug-apk
           path: app/build/outputs/apk/debug/*.apk

@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Swiftdrop"
+rootProject.name = "Tiffinwing"
 include(":app", ":delivery-core")

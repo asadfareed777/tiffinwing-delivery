@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.asadfareed.swiftdrop"
+    namespace = "com.asadfareed.tiffinwing"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.asadfareed.swiftdrop"
+        applicationId = "com.asadfareed.tiffinwing"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

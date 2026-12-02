@@ -1,1 +1,1 @@
--keepclassmembers class com.asadfareed.swiftdrop.** { @kotlinx.serialization.Serializable *; }
+-keepclassmembers class com.asadfareed.tiffinwing.** { @kotlinx.serialization.Serializable *; }

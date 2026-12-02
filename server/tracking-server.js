@@ -1,4 +1,4 @@
-// Swiftdrop live tracking server.
+// Tiffinwing live tracking server.
 //
 // Streams order status, courier location and ETA over a WebSocket using the same
 // JSON protocol the Android app decodes (see TrackingProtocol.kt):
@@ -136,7 +136,7 @@ function start(port = PORT) {
     });
     socket.on("close", stop);
   });
-  console.log(`Swiftdrop tracking server on ws://localhost:${port}`);
+  console.log(`Tiffinwing tracking server on ws://localhost:${port}`);
   return wss;
 }
 

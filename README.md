@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Swiftdrop: food delivery with live tracking" width="100%"/>
+  <img src="docs/banner.png" alt="Tiffinwing: food delivery with live tracking" width="100%"/>
 </p>
 
-<h1 align="center">Swiftdrop: Food Delivery with Live Tracking</h1>
+<h1 align="center">Tiffinwing: Food Delivery with Live Tracking</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white"/>
@@ -13,20 +13,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/asadfareed777/swiftdrop-delivery/releases/latest">
+  <a href="https://github.com/asadfareed777/tiffinwing-delivery/releases/latest">
     <img src="https://img.shields.io/badge/Download-APK-FF5A36?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
   </a>
   &nbsp;
-  <a href="https://github.com/asadfareed777/swiftdrop-delivery/actions/workflows/android.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/swiftdrop-delivery/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
+  <a href="https://github.com/asadfareed777/tiffinwing-delivery/actions/workflows/android.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/tiffinwing-delivery/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
   </a>
 </p>
 
-Swiftdrop is a food-delivery app: browse restaurants, build a cart, check out, then follow your rider live on a map as the order moves from the kitchen to your door. Live updates arrive over a real WebSocket from the included Node.js server, and an offline simulator speaks the same protocol so the app also demos without a backend.
+Tiffinwing is a food-delivery app: browse restaurants, build a cart, check out, then follow your rider live on a map as the order moves from the kitchen to your door. Live updates arrive over a real WebSocket from the included Node.js server, and an offline simulator speaks the same protocol so the app also demos without a backend.
 
 ## Demo
 
-<p align="center"><img src="docs/demo.gif" alt="Swiftdrop demo" width="320"/></p>
+<p align="center"><img src="docs/demo.gif" alt="Tiffinwing demo" width="320"/></p>
 
 ## Screens
 
@@ -40,13 +40,13 @@ Swiftdrop is a food-delivery app: browse restaurants, build a cart, check out, t
 - **Out-of-order messages handled:** a pure reducer only moves statuses forward, drops stale GPS fixes and freezes after delivery, so reconnects and replays never make the UI go backwards.
 - **Custom map:** the city, river, parks, route and rider are drawn with Compose `Canvas`. The camera frames the whole journey, the rider marker glides between fixes and turns with the street, and the part of the route already travelled is greyed out. No Maps SDK or API key is needed.
 - **Routing and ETA:** A* shortest path over the street graph (river bridges, a park and a diagonal boulevard). The ETA combines remaining prep time and riding time.
-- **Cart and checkout:** one restaurant per cart, a delivery fee by distance with free delivery over Rs 2,500, a capped service fee, a small-order fee, the promo codes `SWIFT20` and `FREEDEL`, and rider tips.
+- **Cart and checkout:** one restaurant per cart, a delivery fee by distance with free delivery over Rs 2,500, a capped service fee, a small-order fee, the promo codes `TIFFIN20` and `FREEDEL`, and rider tips.
 - **Two transports, one interface:** `TrackingSocket` is implemented by both the OkHttp client and an in-app simulator. You switch between them in Orders → Live tracking server.
 
 ## Architecture
 
 ```
-swiftdrop/
+tiffinwing/
 ├── delivery-core/            # pure Kotlin, no Android
 │   ├── City.kt               # street graph, A*, Route (interpolation, bearing, remaining distance)
 │   ├── Tracking.kt           # OrderStatus, TrackingEvent, TrackingState reducer, Eta, Backoff
@@ -99,7 +99,7 @@ CI runs all three suites and builds the APK on every push.
 ## Roadmap
 
 - Server-side order state, so reconnects resume instead of replaying
-- Google Maps / MapLibre layer behind the same `CityMapCanvas` API
+- A real map SDK layer behind the same `CityMapCanvas` API
 - Push notifications for status changes (FCM)
 - Rider app sharing `delivery-core`
 
